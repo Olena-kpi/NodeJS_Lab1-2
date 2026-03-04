@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Склад бригади</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <h1>Склад бригади</h1>
+    <h3>Кількість учасників: <%= students.length %></h3>
+
+    <img src="/images/team.png" alt="Фото бригади" />
+
+    <table>
+      <thead>
+        <tr>
+          <th>Студент</th>
+          <th>Профіль</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% students.forEach((student) => { %>
+          <tr>
+            <td><%= student.name %></td>
+            <td><a href="/student/<%= student.id %>">Переглянути →</a></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+
+    <p><a href="/">← Повернутись на головну сторінку</a></p>    
+  </body>
+</html>

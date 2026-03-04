@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= student.name %></title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <h2><%= student.name %></h2>
+    <img src="<%= student.avatar %>" alt="<%= student.name %>" class="student-avatar" />
+
+    <p><strong>GitHub:</strong> <a href="<%= student.github %>" target="_blank"><%= student.github %></a></p>
+
+    <div class="description"><%= student.description %></div>
+
+    <p><a href="/team">← Повернутись до складу бригади</a></p>
+  </body>
+</html>

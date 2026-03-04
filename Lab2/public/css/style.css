@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Unbounded:wght@400;700;900&display=swap');
+
+:root {
+  --bg: #0d0d12;
+  --surface: #16161f;
+  --border: #2a2a3a;
+  --text: #c8c8d8;
+  --text-dim: #6b6b88;
+  --accent: #7c6aff;
+  --accent-glow: rgba(124, 106, 255, 0.25);
+  --green: #39ff8a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse at 20% 20%, rgba(124, 106, 255, 0.06) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 80%, rgba(57, 255, 138, 0.04) 0%, transparent 60%);
+  color: var(--text);
+  font-family: 'JetBrains Mono', monospace;
+  min-height: 100vh;
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ── Typography ── */
+
+h1,
+h2,
+h3,
+th {
+  font-family: 'Unbounded', sans-serif;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  font-weight: 900;
+  background: linear-gradient(120deg, var(--accent), var(--green));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-align: center;
+  margin-bottom: 32px;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin: 32px 0 10px;
+  text-align: center;
+  width: 100%;
+  max-width: 720px;
+}
+
+p {
+  text-align: left;
+  color: var(--text-dim);
+  line-height: 1.75;
+  font-size: 0.875rem;
+  max-width: 720px;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.08em;
+  text-align: center;
+  width: 100%;
+  max-width: 720px;
+  margin-bottom: 16px;
+}
+
+/* ── Links ── */
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 700;
+  border-bottom: 1px solid transparent;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+
+a:hover {
+  color: var(--green);
+  border-bottom-color: var(--green);
+}
+
+/* ── Images ── */
+
+img {
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.5),
+    0 0 0 1px var(--accent-glow);
+  max-width: min(100%, 720px);
+  height: auto;
+  margin: 24px 0;
+  display: block;
+}
+
+/* ── Student avatar ── */
+
+.student-avatar {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 20px var(--accent-glow);
+  margin: 16px 0 24px;
+}
+
+/* ── Table ── */
+
+table {
+  width: 100%;
+  max-width: 720px;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 0.875rem;
+}
+
+thead tr {
+  border-bottom: 2px solid var(--accent);
+}
+
+th {
+  text-align: left;
+  padding: 10px 16px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+tbody tr:hover td {
+  background-color: rgba(124, 106, 255, 0.06);
+}
+
+/* ── Description block ── */
+
+.description {
+  background-color: var(--surface);
+  border-left: 3px solid var(--accent);
+  padding: 16px 20px;
+  border-radius: 0 6px 6px 0;
+  color: var(--text);
+  font-size: 0.875rem;
+  line-height: 1.75;
+  max-width: 720px;
+  width: 100%;
+  margin: 16px 0;
+  text-align: left;
+}
